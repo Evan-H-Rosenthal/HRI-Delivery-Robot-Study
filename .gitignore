@@ -1,0 +1,21 @@
+desktop.ini
+Thumbs.db
+.DS_Store
+.scratch/
+.migration/
+/assets/preview/delivery-robot-crosswalk-lights.gif
+data/private/
+*.tmp
+
+# Large source assets are published in the research-assets-v1 GitHub release.
+/blender/
+/videos/raw-without-sound/
+/videos/test-robot-motion/
+
+# Keep only the compressed final stimuli in the recruiter-facing repository.
+/videos/final-with-sound/*.mp4
+!/videos/final-with-sound/*Compressed*.mp4
+
+# Blender recovery files are local-only redundant backups.
+*.blend1
+
